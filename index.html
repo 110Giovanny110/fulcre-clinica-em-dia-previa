@@ -1,0 +1,47 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Organize agenda, retornos e caixa da sua clínica no Google Sheets.">
+<title>Clínica em Dia | Fulcre</title>
+<link rel="stylesheet" href="estilo.css">
+<script src="demo.js" defer></script>
+</head>
+<body>
+<header class="top wrap"><a class="logo" href="#">fulcre<span>.</span></a><a href="#oferta">Ver a oferta</a></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+<div><p class="product">Clínica em Dia</p><h1>Abra o dia sabendo quem vem e quem precisa de retorno.</h1>
+<p class="intro">Organize agenda, contatos e caixa da clínica em um painel pronto no Google Sheets.</p>
+<a class="button" href="#demonstracao">Experimentar o painel</a><p class="meta">Pagamento único · Acesso pelo navegador</p></div>
+<div class="board" id="demonstracao">
+<div class="bar"><strong>Clínica em Dia</strong><span>Dados fictícios</span></div>
+<nav class="tabs" aria-label="Telas da demonstração">
+<button type="button" data-tab="agenda" aria-pressed="true">Agenda</button>
+<button type="button" data-tab="crm" aria-pressed="false">Retornos</button>
+<button type="button" data-tab="caixa" aria-pressed="false">Caixa</button>
+</nav>
+<div class="board-content" aria-live="polite" id="tela"></div>
+<div class="board-footer"><span>Demonstração interativa</span><button type="button" id="rotacao">Pausar rotação</button></div>
+</div></div></section>
+<section class="wrap routines" aria-labelledby="rotina"><h2 id="rotina">Da primeira mensagem ao caixa do dia.</h2>
+<div class="routine-grid">
+<article><span>Agenda</span><h3>Confira o dia antes do primeiro atendimento.</h3><p>Veja quem marcou, quem confirmou e quem já chegou. Registre encaixes e remarcações no mesmo lugar.</p></article>
+<article><span>Retornos</span><h3>Saiba quem precisa de uma resposta.</h3><p>Registre contatos e datas de retorno. A pontuação põe as pendências mais urgentes em destaque.</p></article>
+<article><span>Caixa</span><h3>Feche o dia com os valores à vista.</h3><p>Registre entradas e saídas e veja o saldo da data escolhida. Use o cadastro para consultar os contatos da clínica.</p></article>
+</div></section>
+<section class="steps-section"><div class="wrap"><h2>Como você começa</h2><ol class="steps">
+<li><strong>Faça sua cópia</strong><p>Abra o modelo no navegador e salve uma cópia no seu Google Drive.</p></li>
+<li><strong>Registre o primeiro atendimento</strong><p>Preencha data, horário, serviço e status na aba Agenda.</p></li>
+<li><strong>Acompanhe pelo painel</strong><p>Veja a agenda do dia, os retornos prioritários e o caixa na tela inicial.</p></li>
+</ol></div></section>
+<section class="wrap offer" id="oferta"><div><p class="product">Clínica em Dia</p><h2>Uma rotina mais fácil de acompanhar.</h2><ul><li>Painel de agenda, retornos e caixa</li><li>Cadastro administrativo e CRM com prioridades</li><li>Modelo para copiar no Google Sheets</li></ul></div>
+<div class="price"><p>Preço de lançamento em avaliação</p><strong>R$ 67</strong><span>Pagamento único</span><a class="button" href="#demonstracao">Testar a demonstração</a><small>Prévia da oferta. Vendas ainda fechadas.</small></div></section>
+<section class="wrap faq"><h2>Perguntas frequentes</h2>
+<details><summary>Onde eu preencho os dados?</summary><p>Nas abas Agenda, Retornos, Cadastro e Caixa do Google Sheets. A tela inicial mostra os indicadores e os registros do dia.</p></details>
+<details><summary>O paciente consegue agendar?</summary><p>A agenda é de uso interno. Você ou a recepção registram cada agendamento.</p></details>
+<details><summary>Inclui prontuário eletrônico?</summary><p>Esta versão cobre a rotina administrativa e o cadastro de contatos. O prontuário eletrônico fica em um sistema próprio da clínica.</p></details>
+<details><summary>Preciso instalar algum programa?</summary><p>Use o Google Sheets pelo navegador com sua conta Google.</p></details>
+</section></main><footer class="wrap">Fulcre · Clínica em Dia</footer>
+</body></html>
