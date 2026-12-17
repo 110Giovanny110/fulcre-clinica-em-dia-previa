@@ -5,18 +5,18 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Agenda, retornos, cadastro e caixa para consultórios pequenos. Um painel de gestão da Fulcre para o Google Sheets.">
 <title>Clínica em Dia | Fulcre</title>
-<link rel="stylesheet" href="estilo.css?v=2">
-<script src="demo.js?v=2" defer></script>
+<link rel="stylesheet" href="estilo.css?v=5">
+<script src="demo.js?v=5" defer></script>
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="logo" href="#">fulcre<span>.</span></a><a href="#oferta">Ver a oferta</a></div></header>
 <main>
 <section class="hero">
 <div class="wrap hero-wrap">
-<p class="product">Clínica em Dia</p>
-<h1>O dia da sua clínica, do primeiro horário ao fechamento do caixa.</h1>
-<p class="lead">Veja quem vem, quem precisa de retorno e quanto entrou. Um painel pronto para organizar a rotina da clínica pelo Google Sheets.</p>
-<div class="devices" aria-label="Prévia ilustrativa do painel Clínica em Dia">
+<p class="product">Clínica em Dia · Fulcre</p>
+<h1>Quem vem hoje? Quem falta confirmar? Quanto entrou?</h1>
+<p class="lead">Abra um painel e tenha essas respostas. Agenda, retornos e caixa no mesmo arquivo, pronto para a rotina de consultórios pequenos.</p>
+<div class="devices" aria-label="Prévia ilustrativa do painel Clínica em Dia"><div class="product-cover" aria-hidden="true"><span>FULCRE</span><strong>Clínica<br>em Dia</strong><small>Agenda · CRM · Caixa</small></div>
 <div class="device main-device"><div class="device-bar"><span></span><span></span><span></span></div><div data-preview="visao"></div></div>
 <div class="device second-device"><div data-preview="crm"></div></div>
 <div class="device third-device"><div data-preview="caixa"></div></div>
@@ -26,9 +26,9 @@
 </div>
 </section>
 <section class="wrap section" id="demonstracao">
-<h2>Veja o que dá pra fazer na rotina da clínica.</h2>
-<p class="section-lead">Abra qualquer tela para testar o fluxo com dados fictícios.</p>
-<div class="gallery">
+<h2>Veja como é um dia com a clínica organizada.</h2>
+<p class="section-lead">As prévias mostram o que muda depois de cada ação. Abra uma tela para experimentar com dados fictícios.</p>
+<p class="demo-disclosure">As telas abaixo são simulações. O arquivo entregue é organizado em abas do Google Sheets.</p><div class="gallery-control"><button type="button" id="gallery-motion">Pausar prévias</button></div><div class="gallery">
 <article><h3>Agenda e recepção</h3><p>Marque horários, confirme e acompanhe as chegadas.</p><button class="screen-link" data-open="agenda" aria-label="Testar Agenda e recepção"><span data-preview="agenda"></span></button></article>
 <article><h3>Retornos com prioridade</h3><p>Veja quem está esperando uma resposta e por onde começar.</p><button class="screen-link" data-open="crm" aria-label="Testar Retornos com prioridade"><span data-preview="crm"></span></button></article>
 <article><h3>Caixa do dia</h3><p>Registre entradas e saídas e confira quanto ficou no caixa.</p><button class="screen-link" data-open="caixa" aria-label="Testar Caixa do dia"><span data-preview="caixa"></span></button></article>
@@ -36,7 +36,7 @@
 </div>
 </section>
 <section class="band" aria-labelledby="telas">
-<div class="wrap"><h2 id="telas">Os números do dia, à vista.</h2><p>Deslize para ver os painéis de agenda, retornos, cadastro e caixa.</p>
+<div class="wrap"><h2 id="telas">Os números do dia, à vista.</h2><p>Passe pelas áreas de trabalho. Cada uma reúne as informações que você usa naquela tarefa.</p>
 <div class="carousel-controls"><button type="button" data-slide="-1" aria-label="Tela anterior">‹</button><button type="button" id="rotation">Pausar rotação</button><button type="button" data-slide="1" aria-label="Próxima tela">›</button></div>
 <div class="rail" tabindex="0" aria-label="Carrossel de telas">
 <div class="slide"><div data-preview="visao"></div><strong>Visão geral</strong></div>
@@ -45,7 +45,7 @@
 <div class="slide"><div data-preview="caixa"></div><strong>Caixa</strong></div>
 <div class="slide"><div data-preview="cadastro"></div><strong>Cadastro</strong></div>
 </div>
-<p class="rail-note">Abra pelo navegador e guarde sua cópia no Google Drive.</p></div>
+<ul class="access-strip"><li><strong>Abre no navegador</strong><span>Use sua conta Google.</span></li><li><strong>Cópia no seu Drive</strong><span>Um arquivo para a equipe.</span></li><li><strong>Pagamento único</strong><span>R$ 67 em avaliação.</span></li></ul></div>
 </section>
 <section class="wrap section workflow">
 <div><h2>Do primeiro horário ao fim do expediente.</h2><p>A recepção marca o atendimento, atualiza a chegada e registra o pagamento. As ações do dia aparecem juntas na visão geral.</p><button class="button" data-open="agenda">Simular um agendamento</button></div>
@@ -62,14 +62,15 @@
 <article><h3>Cadastro e CRM</h3><p>Base administrativa com contatos e próximos passos em ordem de prioridade.</p></article>
 <article><h3>Caixa</h3><p>Entradas, saídas, formas de pagamento e fechamento diário.</p></article>
 </div>
+<p class="kit-extra"><strong>Guia rápido incluso</strong> com checklist diário e três mensagens para confirmação, remarcação e retorno.</p>
 </section>
 <section class="band" id="oferta"><div class="wrap section offer">
-<div><p class="product">Clínica em Dia</p><h2>Uma rotina organizada para consultórios e clínicas pequenas.</h2><ul><li>Agenda e recepção</li><li>Contatos e retornos com pontuação</li><li>Controle de entradas e saídas</li><li>Modelo para copiar no Google Sheets</li></ul></div>
-<div class="price"><p>Preço de lançamento em avaliação</p><strong>R$ 67</strong><span>Pagamento único</span><button class="button" data-open="visao">Experimentar a demonstração</button><small>Prévia da oferta. Vendas ainda fechadas.</small></div>
+<div><p class="product">Clínica em Dia · Fulcre</p><h2>Clínica em Dia</h2><ul><li>Agenda e recepção</li><li>Contatos e retornos com pontuação</li><li>Controle de entradas e saídas</li><li>Arquivo para abrir no Google Sheets e guia rápido</li></ul></div>
+<div class="price"><div class="offer-cover"><div class="device"><div data-preview="visao"></div></div></div><p>Preço de lançamento em avaliação</p><strong>R$ 67</strong><span>Pagamento único</span><button class="button" data-open="visao">Experimentar a demonstração</button><small>Prévia da oferta. Vendas ainda fechadas.</small></div>
 </div></section>
 <section class="wrap section access"><h2>Do acesso ao primeiro atendimento.</h2><ol>
-<li><strong>Abra o link</strong><p>A entrega é digital. Use sua conta Google para abrir o arquivo.</p></li>
-<li><strong>Guarde uma cópia</strong><p>Faça uma cópia do modelo no seu Drive.</p></li>
+<li><strong>Receba o link por e-mail</strong><p>A entrega é digital. Abra o arquivo com sua conta Google.</p></li>
+<li><strong>Guarde uma cópia</strong><p>Envie o arquivo ao seu Drive, abra no Google Sheets e salve a cópia.</p></li>
 <li><strong>Preencha os campos da clínica</strong><p>Registre o primeiro horário na aba Agenda e confira o resumo no painel.</p></li>
 </ol></section>
 <section class="wrap section faq"><h2>Perguntas frequentes</h2>
@@ -81,9 +82,13 @@
 </main>
 <footer class="wrap">Fulcre · Clínica em Dia</footer>
 <dialog id="demo-dialog" aria-labelledby="demo-title">
-<div class="dialog-head"><div><strong id="demo-title">Clínica em Dia</strong><small>Simulação com dados fictícios. Experimente os controles.</small></div><button type="button" id="close-dialog" aria-label="Fechar demonstração">×</button></div>
+<div class="dialog-head"><div><strong id="demo-title">Clínica em Dia</strong><small>Simulação com dados fictícios. No arquivo entregue, você faz esses lançamentos nas abas.</small></div><button type="button" id="close-dialog" aria-label="Fechar demonstração">×</button></div>
 <div id="interactive"></div>
-<form id="visit-form" hidden><label>Nome de teste <input id="visit-name" maxlength="42" required placeholder="Ex.: Paciente Teste 08"></label><label>Horário <input id="visit-time" type="time" required value="15:30"></label><button class="button" type="submit">Salvar simulação</button><p id="form-message" role="status"></p></form>
+<form id="visit-form" hidden><label><span id="entry-label">Nome de teste</span><input id="visit-name" maxlength="42" required placeholder="Ex.: Paciente Teste 08"></label><label id="detail-field"><span id="detail-label">Horário</span><input id="visit-time" type="time" required value="15:30"></label><button class="button" type="submit">Salvar simulação</button><p id="form-message" role="status"></p></form>
 </dialog>
 </body></html>
+
+
+
+
 
