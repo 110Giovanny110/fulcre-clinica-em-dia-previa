@@ -2,46 +2,88 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Organize agenda, retornos e caixa da sua clínica no Google Sheets.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Agenda, retornos, cadastro e caixa para consultórios pequenos. Um painel de gestão da Fulcre para o Google Sheets.">
 <title>Clínica em Dia | Fulcre</title>
-<link rel="stylesheet" href="estilo.css">
-<script src="demo.js" defer></script>
+<link rel="stylesheet" href="estilo.css?v=2">
+<script src="demo.js?v=2" defer></script>
 </head>
 <body>
-<header class="top wrap"><a class="logo" href="#">fulcre<span>.</span></a><a href="#oferta">Ver a oferta</a></header>
+<header class="top"><div class="wrap"><a class="logo" href="#">fulcre<span>.</span></a><a href="#oferta">Ver a oferta</a></div></header>
 <main>
-<section class="hero"><div class="wrap hero-grid">
-<div><p class="product">Clínica em Dia</p><h1>Abra o dia sabendo quem vem e quem precisa de retorno.</h1>
-<p class="intro">Organize agenda, contatos e caixa da clínica em um painel pronto no Google Sheets.</p>
-<a class="button" href="#demonstracao">Experimentar o painel</a><p class="meta">Pagamento único · Acesso pelo navegador</p></div>
-<div class="board" id="demonstracao">
-<div class="bar"><strong>Clínica em Dia</strong><span>Dados fictícios</span></div>
-<nav class="tabs" aria-label="Telas da demonstração">
-<button type="button" data-tab="agenda" aria-pressed="true">Agenda</button>
-<button type="button" data-tab="crm" aria-pressed="false">Retornos</button>
-<button type="button" data-tab="caixa" aria-pressed="false">Caixa</button>
-</nav>
-<div class="board-content" aria-live="polite" id="tela"></div>
-<div class="board-footer"><span>Demonstração interativa</span><button type="button" id="rotacao">Pausar rotação</button></div>
-</div></div></section>
-<section class="wrap routines" aria-labelledby="rotina"><h2 id="rotina">Da primeira mensagem ao caixa do dia.</h2>
-<div class="routine-grid">
-<article><span>Agenda</span><h3>Confira o dia antes do primeiro atendimento.</h3><p>Veja quem marcou, quem confirmou e quem já chegou. Registre encaixes e remarcações no mesmo lugar.</p></article>
-<article><span>Retornos</span><h3>Saiba quem precisa de uma resposta.</h3><p>Registre contatos e datas de retorno. A pontuação põe as pendências mais urgentes em destaque.</p></article>
-<article><span>Caixa</span><h3>Feche o dia com os valores à vista.</h3><p>Registre entradas e saídas e veja o saldo da data escolhida. Use o cadastro para consultar os contatos da clínica.</p></article>
+<section class="hero">
+<div class="wrap hero-wrap">
+<p class="product">Clínica em Dia</p>
+<h1>O dia da sua clínica, do primeiro horário ao fechamento do caixa.</h1>
+<p class="lead">Veja quem vem, quem precisa de retorno e quanto entrou. Um painel pronto para organizar a rotina da clínica pelo Google Sheets.</p>
+<div class="devices" aria-label="Prévia ilustrativa do painel Clínica em Dia">
+<div class="device main-device"><div class="device-bar"><span></span><span></span><span></span></div><div data-preview="visao"></div></div>
+<div class="device second-device"><div data-preview="crm"></div></div>
+<div class="device third-device"><div data-preview="caixa"></div></div>
+</div>
+<a class="button" href="#demonstracao">Ver o painel em funcionamento</a>
+<p class="benefits">Google Sheets <span>·</span> Acesso no navegador <span>·</span> Pagamento único</p>
+</div>
+</section>
+<section class="wrap section" id="demonstracao">
+<h2>Veja o que dá pra fazer na rotina da clínica.</h2>
+<p class="section-lead">Abra qualquer tela para testar o fluxo com dados fictícios.</p>
+<div class="gallery">
+<article><h3>Agenda e recepção</h3><p>Marque horários, confirme e acompanhe as chegadas.</p><button class="screen-link" data-open="agenda" aria-label="Testar Agenda e recepção"><span data-preview="agenda"></span></button></article>
+<article><h3>Retornos com prioridade</h3><p>Veja quem está esperando uma resposta e por onde começar.</p><button class="screen-link" data-open="crm" aria-label="Testar Retornos com prioridade"><span data-preview="crm"></span></button></article>
+<article><h3>Caixa do dia</h3><p>Registre entradas e saídas e confira quanto ficou no caixa.</p><button class="screen-link" data-open="caixa" aria-label="Testar Caixa do dia"><span data-preview="caixa"></span></button></article>
+<article><h3>Cadastro de pacientes</h3><p>Encontre o contato e consulte o histórico de agendamentos.</p><button class="screen-link" data-open="cadastro" aria-label="Testar Cadastro de pacientes"><span data-preview="cadastro"></span></button></article>
+</div>
+</section>
+<section class="band" aria-labelledby="telas">
+<div class="wrap"><h2 id="telas">Os números do dia, à vista.</h2><p>Deslize para ver os painéis de agenda, retornos, cadastro e caixa.</p>
+<div class="carousel-controls"><button type="button" data-slide="-1" aria-label="Tela anterior">‹</button><button type="button" id="rotation">Pausar rotação</button><button type="button" data-slide="1" aria-label="Próxima tela">›</button></div>
+<div class="rail" tabindex="0" aria-label="Carrossel de telas">
+<div class="slide"><div data-preview="visao"></div><strong>Visão geral</strong></div>
+<div class="slide"><div data-preview="agenda"></div><strong>Agenda</strong></div>
+<div class="slide"><div data-preview="crm"></div><strong>Retornos</strong></div>
+<div class="slide"><div data-preview="caixa"></div><strong>Caixa</strong></div>
+<div class="slide"><div data-preview="cadastro"></div><strong>Cadastro</strong></div>
+</div>
+<p class="rail-note">Abra pelo navegador e guarde sua cópia no Google Drive.</p></div>
+</section>
+<section class="wrap section workflow">
+<div><h2>Do primeiro horário ao fim do expediente.</h2><p>A recepção marca o atendimento, atualiza a chegada e registra o pagamento. As ações do dia aparecem juntas na visão geral.</p><button class="button" data-open="agenda">Simular um agendamento</button></div>
+<div class="device"><div class="device-bar"><span></span><span></span><span></span></div><div data-preview="agenda"></div></div>
+</section>
+<section class="wash"><div class="wrap section workflow">
+<div class="device"><div class="device-bar"><span></span><span></span><span></span></div><div data-preview="crm"></div></div>
+<div><h2>Saiba quem precisa de retorno hoje.</h2><p>Cadastre o contato, defina uma data e acompanhe a situação. Retornos que venceram ou que são pra hoje recebem mais pontos e aparecem no topo.</p><button class="button" data-open="crm">Explorar o CRM</button></div>
 </div></section>
-<section class="steps-section"><div class="wrap"><h2>Como você começa</h2><ol class="steps">
-<li><strong>Faça sua cópia</strong><p>Abra o modelo no navegador e salve uma cópia no seu Google Drive.</p></li>
-<li><strong>Registre o primeiro atendimento</strong><p>Preencha data, horário, serviço e status na aba Agenda.</p></li>
-<li><strong>Acompanhe pelo painel</strong><p>Veja a agenda do dia, os retornos prioritários e o caixa na tela inicial.</p></li>
-</ol></div></section>
-<section class="wrap offer" id="oferta"><div><p class="product">Clínica em Dia</p><h2>Uma rotina mais fácil de acompanhar.</h2><ul><li>Painel de agenda, retornos e caixa</li><li>Cadastro administrativo e CRM com prioridades</li><li>Modelo para copiar no Google Sheets</li></ul></div>
-<div class="price"><p>Preço de lançamento em avaliação</p><strong>R$ 67</strong><span>Pagamento único</span><a class="button" href="#demonstracao">Testar a demonstração</a><small>Prévia da oferta. Vendas ainda fechadas.</small></div></section>
-<section class="wrap faq"><h2>Perguntas frequentes</h2>
-<details><summary>Onde eu preencho os dados?</summary><p>Nas abas Agenda, Retornos, Cadastro e Caixa do Google Sheets. A tela inicial mostra os indicadores e os registros do dia.</p></details>
-<details><summary>O paciente consegue agendar?</summary><p>A agenda é de uso interno. Você ou a recepção registram cada agendamento.</p></details>
-<details><summary>Inclui prontuário eletrônico?</summary><p>Esta versão cobre a rotina administrativa e o cadastro de contatos. O prontuário eletrônico fica em um sistema próprio da clínica.</p></details>
-<details><summary>Preciso instalar algum programa?</summary><p>Use o Google Sheets pelo navegador com sua conta Google.</p></details>
-</section></main><footer class="wrap">Fulcre · Clínica em Dia</footer>
+<section class="wrap section kit">
+<h2>O que vem no modelo</h2>
+<div class="kit-grid">
+<article><h3>Painel e agenda</h3><p>Resumo do dia, horários e situação de cada atendimento.</p></article>
+<article><h3>Cadastro e CRM</h3><p>Base administrativa com contatos e próximos passos em ordem de prioridade.</p></article>
+<article><h3>Caixa</h3><p>Entradas, saídas, formas de pagamento e fechamento diário.</p></article>
+</div>
+</section>
+<section class="band" id="oferta"><div class="wrap section offer">
+<div><p class="product">Clínica em Dia</p><h2>Uma rotina organizada para consultórios e clínicas pequenas.</h2><ul><li>Agenda e recepção</li><li>Contatos e retornos com pontuação</li><li>Controle de entradas e saídas</li><li>Modelo para copiar no Google Sheets</li></ul></div>
+<div class="price"><p>Preço de lançamento em avaliação</p><strong>R$ 67</strong><span>Pagamento único</span><button class="button" data-open="visao">Experimentar a demonstração</button><small>Prévia da oferta. Vendas ainda fechadas.</small></div>
+</div></section>
+<section class="wrap section access"><h2>Do acesso ao primeiro atendimento.</h2><ol>
+<li><strong>Abra o link</strong><p>A entrega é digital. Use sua conta Google para abrir o arquivo.</p></li>
+<li><strong>Guarde uma cópia</strong><p>Faça uma cópia do modelo no seu Drive.</p></li>
+<li><strong>Preencha os campos da clínica</strong><p>Registre o primeiro horário na aba Agenda e confira o resumo no painel.</p></li>
+</ol></section>
+<section class="wrap section faq"><h2>Perguntas frequentes</h2>
+<details><summary>Onde eu preencho as informações?</summary><p>Nas abas Agenda, CRM, Cadastro e Caixa do Google Sheets. O painel reúne os indicadores.</p></details>
+<details><summary>O paciente consegue marcar sozinho?</summary><p>A agenda é interna. Você ou a recepção registram os horários.</p></details>
+<details><summary>Inclui prontuário eletrônico?</summary><p>Esta versão é administrativa. Prontuário clínico fica no sistema próprio da clínica.</p></details>
+<details><summary>Tem mensalidade ou instalação?</summary><p>O formato proposto é pagamento único. O arquivo abre no Google Sheets pelo navegador.</p></details>
+</section>
+</main>
+<footer class="wrap">Fulcre · Clínica em Dia</footer>
+<dialog id="demo-dialog" aria-labelledby="demo-title">
+<div class="dialog-head"><div><strong id="demo-title">Clínica em Dia</strong><small>Simulação com dados fictícios. Experimente os controles.</small></div><button type="button" id="close-dialog" aria-label="Fechar demonstração">×</button></div>
+<div id="interactive"></div>
+<form id="visit-form" hidden><label>Nome de teste <input id="visit-name" maxlength="42" required placeholder="Ex.: Paciente Teste 08"></label><label>Horário <input id="visit-time" type="time" required value="15:30"></label><button class="button" type="submit">Salvar simulação</button><p id="form-message" role="status"></p></form>
+</dialog>
 </body></html>
+
